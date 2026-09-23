@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #222;
+    font-family: Arial, sans-serif;
+}
+.phone-container {
+    width: 320px;
+    background-color: #000;
+    border-radius: 25px;
+    padding: 20px;
+}
+.calculator-screen {
+    height: 150px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    background-color: #111;
+    color: white;
+    overflow: hidden;
+}
+.previous-operand {
+    font-size: 30px;
+    color: #aaa;
+    min-height: 30px;
+}
+.current-operand {
+    font-size: 55px;
+    font-weight: bold;
+    min-height: 65px;
+}
+.calculator-keypad button {
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    font-size: 27px;
+    cursor: pointer;
+}
+.btn-number {
+    background-color: #333;
+    color: white;
+} 
+.btn-function {
+    background-color: #a5a5a5;
+    color: black;
+}
+.btn-operator,
+.btn-equals {
+    background-color: orange;
+    color: white;
+}
+.calculator-keypad button:hover {
+    opacity: 0.8;
+}
+.calculator-keypad button:active {
+    transform: scale(3);
+}
